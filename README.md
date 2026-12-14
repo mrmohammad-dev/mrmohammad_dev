@@ -56,9 +56,6 @@ Building Telegram bots, API integrations, and automated workflows to create usef
 **Focus areas:** Telegram Bot API · Bot command systems · Webhook integration · API connectivity · Automation workflows · AI-powered bot capabilities
 **Scope:** Areas of work. Specific implementations are added once documented.
 
-### Boar
-*Minecraft Development / Compatibility Engineering*
-
 Independent development and compatibility work focused on improving Geyser and Folia support in a Minecraft anti-cheat project.
 
 **Focus areas:** Minecraft server architecture · Geyser compatibility · Folia compatibility · Packet handling · Movement-related systems · Performance-conscious engineering
